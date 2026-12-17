@@ -27,7 +27,7 @@ OUTPUT_DIR_ENV = "MAKEFUN_OUTPUT_DIR"
 
 LINE = (
     "I die at the twist on purpose \u2014 your brother texts the ending "
-    "40 seconds early, and I'm the only one in this house with boundaries."
+    "40 seconds early, and I'm the only one here who can enforce a boundary."
 )
 
 
